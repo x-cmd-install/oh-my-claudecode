@@ -37,22 +37,22 @@ Total: **656,992** lines of code across **2196** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 41,303 · **Forks**: 3,678 · **Open issues**: 1,636 · **Contributors**: 178
+- **Stars**: 41,319 · **Forks**: 3,675 · **Open issues**: 1,636 · **Contributors**: 178
 
 ## Totals (cumulative)
 
-- **Releases**: 294 · **Merged PRs**: 2723 · **Open PRs**: 31 · **Closed issues**: 1610 · **Open issues**: 26 · **Commits**: 6683
+- **Releases**: 294 · **Merged PRs**: 2730 · **Open PRs**: 25 · **Closed issues**: 1610 · **Open issues**: 26 · **Commits**: 6683
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 216 | 31 | 20 | 25 | 123 |
-| last60d | 2026-10-11 | 39 | 706 | 31 | 94 | 25 | 870 |
-| 90d | 2026-09-11 | 44 | 916 | 31 | 175 | 25 | 1438 |
-| last180d | 2026-06-13 | 62 | 1267 | 31 | 393 | 26 | 2726 |
-| 360d | 2025-12-15 | 100 | 2723 | 31 | 1610 | 26 | 5165 |
-| last720d | 2024-12-20 | 100 | 2723 | 31 | 1610 | 26 | 6683 |
+| 30d | 2026-11-11 | 4 | 189 | 23 | 18 | 24 | 123 |
+| last60d | 2026-10-12 | 39 | 704 | 25 | 92 | 25 | 870 |
+| 90d | 2026-09-12 | 43 | 914 | 25 | 174 | 25 | 1438 |
+| last180d | 2026-06-14 | 62 | 1273 | 25 | 393 | 26 | 2726 |
+| 360d | 2025-12-16 | 100 | 2730 | 25 | 1610 | 26 | 5165 |
+| last720d | 2024-12-21 | 100 | 2730 | 25 | 1610 | 26 | 6683 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for oh-my-claudecode lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:41:34Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:46:05Z._
