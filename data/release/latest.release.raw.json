@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/485175828",
-  "assets_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/485175828/assets",
-  "upload_url": "https://uploads.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/485175828/assets{?name,label}",
-  "html_url": "https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.10.0",
-  "id": 485175828,
+  "url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/487193773",
+  "assets_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/487193773/assets",
+  "upload_url": "https://uploads.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/487193773/assets{?name,label}",
+  "html_url": "https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.13.0",
+  "id": 487193773,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQ2bIec4c6zIU",
-  "tag_name": "v5.10.0",
+  "node_id": "RE_kwDOQ2bIec4dCfyt",
+  "tag_name": "v5.13.0",
   "target_commitish": "main",
-  "name": "v5.10.0",
+  "name": "v5.13.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-16T16:32:43Z",
-  "updated_at": "2026-12-16T17:15:54Z",
-  "published_at": "2026-12-16T17:15:54Z",
+  "created_at": "2026-12-17T22:47:33Z",
+  "updated_at": "2026-12-17T23:57:21Z",
+  "published_at": "2026-12-17T23:57:21Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/tarball/v5.10.0",
-  "zipball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/zipball/v5.10.0",
-  "body": "# oh-my-claudecode v5.10.0: run Lean inside, run the lint\n\n## Release Notes\n\nRelease with **2 new features**, **9 bug fixes**, **1 other change** across **24 merged PRs**.\n\n### Highlights\n\n- **feat(statechart): run Lean inside the existing statechart command** (#5497)\n- **perf(ci): run the lint and path-gate jobs on Node 24** (#5353)\n\n### New Features\n\n- **feat(statechart): run Lean inside the existing statechart command** (#5497)\n- **perf(ci): run the lint and path-gate jobs on Node 24** (#5353)\n\n### Bug Fixes\n\n- **fix(release): keep docs/jev/evidence out of the npm package** (#5533)\n- **fix(ultragoal): point the final gate at an existing review path** (#5524)\n- **fix(skills): keep loop stop rules within the first 19,000 bytes** (#5521)\n- **fix(hooks): skip node_modules in rules and directory README injectors** (#5526)\n- **fix(hooks): treat Agent like Task in post-tool-verifier** (#5527)\n- **fix(hooks): remove PreCompact entries whose systemMessage Claude Code discards** (#5528)\n- **fix(hooks): record project-memory hot paths when run through run.cjs** (#5522)\n- **fix(hooks): support opting out of context-guard-stop** (#5360)\n- **fix(session-start): read MachineGuid in the Windows occupancy batch** (#5500)\n\n### Refactoring\n\n- **refactor(state): resolve state paths through resolveSessionStatePaths** (#5516)\n- **refactor(team): keep binary resolver un-deprecated and drop v1 runtime types from runtime-cli** (#5515)\n- **refactor(installer): read hook settings from HOOKS_SETTINGS_CONFIG_NODE** (#5514)\n- **refactor(team): stop building the unused second team CLI (src/cli/team.ts)** (#5242)\n\n### Documentation\n\n- **docs(agents): fix dead reference and contradiction in executor and git-master prompts** (#5525)\n\n### Other Changes\n\n- **chore(project-memory): mark three uncalled helpers @deprecated** (#5523)\n\n### Stats\n\n- **24 PRs merged** | **2 new features** | **9 bug fixes** | **0 security/hardening improvements** | **1 other change**\n\n### Install / Update\n\nThe npm CLI and the Claude Code marketplace/plugin are separate install tracks, not either/or replacements. Update whichever track you use; if you have both installed, update both. CLI-dependent skill paths such as `ask` and CLI-backed `team` require the `omc` CLI from the npm package.\n\n**CLI / runtime:**\n\n```bash\nnpm install -g oh-my-claude-sisyphus@5.10.0\n```\n\n**Claude Code plugin:**\n\n```text\n/plugin marketplace update omc\n```\n\n**Full Changelog**: https://github.com/Yeachan-Heo/oh-my-claudecode/compare/v5.9.0...v5.10.0\n\n## Contributors\n\nThank you to all contributors who made this release possible!\n\n@iyoda @maciejdrazkowski @pangpang778 @seunggabi @Yeachan-Heo\n",
-  "mentions_count": 6
+  "tarball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/tarball/v5.13.0",
+  "zipball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/zipball/v5.13.0",
+  "body": "# oh-my-claudecode v5.13.0: run advisor roles\n\n## Release Notes\n\nRelease with **1 new feature** across **1 merged PR**.\n\n### Highlights\n\n- **feat(ask): run advisor roles read-only by default** (#5578)\n\n### New Features\n\n- **feat(ask): run advisor roles read-only by default** (#5578)\n\n### Stats\n\n- **1 PR merged** | **1 new feature** | **0 bug fixes** | **0 security/hardening improvements** | **0 other changes**\n\n### Install / Update\n\nThe npm CLI and the Claude Code marketplace/plugin are separate install tracks, not either/or replacements. Update whichever track you use; if you have both installed, update both. CLI-dependent skill paths such as `ask` and CLI-backed `team` require the `omc` CLI from the npm package.\n\n**CLI / runtime:**\n\n```bash\nnpm install -g oh-my-claude-sisyphus@5.13.0\n```\n\n**Claude Code plugin:**\n\n```text\n/plugin marketplace update omc\n```\n\n**Full Changelog**: https://github.com/Yeachan-Heo/oh-my-claudecode/compare/v5.12.0...v5.13.0\n\n## Contributors\n\nThank you to all contributors who made this release possible!\n\n@maciejdrazkowski @Yeachan-Heo\n",
+  "mentions_count": 2
 }
