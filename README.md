@@ -14,15 +14,15 @@ x install oh-my-claudecode
 
 ## Code insight
 
-Total: **704,409** lines of code across **2267** files in the top 5 languages.
+Total: **720,181** lines of code across **2356** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 511,946 | 45,584 | 58,864 | 1794 |
-| JavaScript | 127,130 | 16,974 | 9,246 | 343 |
-| Json | 43,248 | 0 | 0 | 86 |
-| Python | 16,209 | 408 | 1,665 | 17 |
-| Sh | 3,886 | 730 | 681 | 27 |
+| TypeScript | 519,529 | 45,842 | 59,903 | 1843 |
+| JavaScript | 135,200 | 17,696 | 10,072 | 381 |
+| Json | 43,334 | 0 | 0 | 87 |
+| Python | 16,211 | 408 | 1,665 | 17 |
+| Sh | 3,917 | 739 | 681 | 28 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **704,409** lines of code across **2267** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v5.13.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Latest**: `v5.18.0` (2026-12-19)
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
-- **Stars**: 41,394 · **Forks**: 3,684 · **Open issues**: 1,648 · **Contributors**: 187
+- **Stars**: 41,399 · **Forks**: 3,684 · **Open issues**: 1,649 · **Contributors**: 187
 
 ## Totals (cumulative)
 
-- **Releases**: 299 · **Merged PRs**: 2963 · **Open PRs**: 45 · **Closed issues**: 1636 · **Open issues**: 12 · **Commits**: 7110
+- **Releases**: 304 · **Merged PRs**: 3013 · **Open PRs**: 75 · **Closed issues**: 1637 · **Open issues**: 12 · **Commits**: 7518
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 9 | 374 | 45 | 36 | 10 | 451 |
-| last60d | 2026-10-19 | 38 | 847 | 45 | 103 | 11 | 1148 |
-| 90d | 2026-09-19 | 48 | 1123 | 45 | 194 | 11 | 1780 |
-| last180d | 2026-06-21 | 66 | 1482 | 45 | 399 | 12 | 3064 |
-| 360d | 2025-12-23 | 100 | 2963 | 45 | 1636 | 12 | 5526 |
-| last720d | 2024-12-28 | 100 | 2963 | 45 | 1636 | 12 | 7110 |
+| 30d | 2026-11-19 | 14 | 420 | 75 | 36 | 10 | 613 |
+| last60d | 2026-10-20 | 43 | 891 | 75 | 99 | 11 | 1310 |
+| 90d | 2026-09-20 | 53 | 1170 | 75 | 195 | 11 | 1942 |
+| last180d | 2026-06-22 | 71 | 1531 | 75 | 398 | 12 | 3226 |
+| 360d | 2025-12-24 | 100 | 3013 | 75 | 1637 | 12 | 5688 |
+| last720d | 2024-12-29 | 100 | 3013 | 75 | 1637 | 12 | 7518 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for oh-my-claudecode lives in the [x-cmd/install](https://githu
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:59:06Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:02:24Z._
