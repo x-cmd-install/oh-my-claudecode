@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/489668890",
-  "assets_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/489668890/assets",
-  "upload_url": "https://uploads.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/489668890/assets{?name,label}",
-  "html_url": "https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.23.0",
-  "id": 489668890,
+  "url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/490563805",
+  "assets_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/490563805/assets",
+  "upload_url": "https://uploads.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/490563805/assets{?name,label}",
+  "html_url": "https://github.com/Yeachan-Heo/oh-my-claudecode/releases/tag/v5.26.0",
+  "id": 490563805,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOQ2bIec4dL8Ea",
-  "tag_name": "v5.23.0",
+  "node_id": "RE_kwDOQ2bIec4dPWjd",
+  "tag_name": "v5.26.0",
   "target_commitish": "main",
-  "name": "v5.23.0",
+  "name": "v5.26.0",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-20T02:38:56Z",
-  "updated_at": "2026-12-20T03:22:11Z",
-  "published_at": "2026-12-20T03:22:11Z",
+  "created_at": "2026-12-20T23:37:59Z",
+  "updated_at": "2026-12-21T01:02:17Z",
+  "published_at": "2026-12-21T01:02:17Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/tarball/v5.23.0",
-  "zipball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/zipball/v5.23.0",
-  "body": "# oh-my-claudecode v5.23.0: block plan-mode turns, account session launcher, the user edits\n\n## Release Notes\n\nRelease with **6 new features**, **2 bug fixes** across **8 merged PRs**.\n\n### Highlights\n\n- **feat(hooks): block plan-mode turns that end without a question or a plan** (#5624)\n- **feat(provider): account session launcher through the local gateway** (#5638)\n- **feat(task-list): the user edits the main task list with omc tasks, and the agent is told of the edit once** (#5656)\n- **feat(skills): add explicit-only goal-draft skill and omc goal check** (#5682)\n- **feat: add opt-in background-job gate, agent_yield results and ACP client** (#5691)\n\n### New Features\n\n- **feat(hooks): block plan-mode turns that end without a question or a plan** (#5624)\n- **feat(provider): account session launcher through the local gateway** (#5638)\n- **feat(task-list): the user edits the main task list with omc tasks, and the agent is told of the edit once** (#5656)\n- **feat(skills): add explicit-only goal-draft skill and omc goal check** (#5682)\n- **feat: add opt-in background-job gate, agent_yield results and ACP client** (#5691)\n- **feat: add scripted cron jobs, plan inventory and human-ask graph nodes behind switches** (#5692)\n\n### Bug Fixes\n\n- **fix(jev): close shared-state and budget gaps in the compaction module** (#5710)\n- **fix(jev): clamp local server probabilities to 0-1** (#5723)\n\n### Stats\n\n- **8 PRs merged** | **6 new features** | **2 bug fixes** | **0 security/hardening improvements** | **0 other changes**\n\n### Install / Update\n\nThe npm CLI and the Claude Code marketplace/plugin are separate install tracks, not either/or replacements. Update whichever track you use; if you have both installed, update both. CLI-dependent skill paths such as `ask` and CLI-backed `team` require the `omc` CLI from the npm package.\n\n**CLI / runtime:**\n\n```bash\nnpm install -g oh-my-claude-sisyphus@5.23.0\n```\n\n**Claude Code plugin:**\n\n```text\n/plugin marketplace update omc\n```\n\n**Full Changelog**: https://github.com/Yeachan-Heo/oh-my-claudecode/compare/v5.22.0...v5.23.0\n\n## Contributors\n\nThank you to all contributors who made this release possible!\n\n@maciejdrazkowski @Yeachan-Heo\n",
-  "mentions_count": 2
+  "tarball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/tarball/v5.26.0",
+  "zipball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/zipball/v5.26.0",
+  "body": "# oh-my-claudecode v5.26.0: Bug Fixes and New Features\n\n## Release Notes\n\nRelease with **5 new features** and **13 bug fixes** across **20 merged PRs**.\n\n### Highlights\n\n- **advisor-limit: a missing /proc is 'not recognised' (alive), not 'absent'** (#5754)\n- **feat(skills): add manual actions-audit skill** (#5756)\n- **feat(sandbox): add the sandbox provider SPI types and request checks** (#5759)\n- **feat(effect-accept): add the effect acceptance rules parser** (#5762)\n- **feat(effect-journal): add the locked effect journal** (#5761)\n\n### New Features\n\n- **advisor-limit: a missing /proc is 'not recognised' (alive), not 'absent'** (#5754)\n- **feat(skills): add manual actions-audit skill** (#5756)\n- **feat(sandbox): add the sandbox provider SPI types and request checks** (#5759)\n- **feat(effect-accept): add the effect acceptance rules parser** (#5762)\n- **feat(effect-journal): add the locked effect journal** (#5761)\n\n### Bug Fixes\n\n- **fix(omc-doctor): set NoDefaultCurrentDirectoryInExePath at the top of scripts/omc-doctor.mjs (inline, no import) and make the guard test notice it** (#5745)\n- **fix(omc-doctor): substitute ${CLAUDE_SKILL_DIR} in text printed by `guide`** (#5744)\n- **fix(shell-parse): give nested() its own here-document queue** (#5741)\n- **provider guard: decode short \\u and \\U ANSI-C escapes** (#5747)\n- **provider instructions: bound a symlinked chain file above the task directory to its own directory** (#5748)\n- **fix(provider-task): do not lose result_raw to the opportunistic sweep (DRAFT, ask the maintainer about the cleanup default)** (#5732)\n- **provider guard: bound the literal pid of the allowed kill form** (#5749)\n- **fix(skills): reopen the ralplan and plan review loops after an Architect BLOCK** (#5519)\n- **fix(settings-merge): keep secret-named OMC_* keys out of the --template-out file** (#5753)\n- **fix(provider-task): harden the Windows executable search before the sweep spawns git** (#5752)\n- **fix(hooks): remove the dead context-percent gate at agent spawn** (#5531)\n- **git guardrails: read the script after options that follow -c** (#5735)\n- **fix(provider): run untracked files through verifyPath in advisor input** (#5746)\n\n### Tests\n\n- **test(hooks): pin the host contract of the jev-compaction hooks module** (#5766)\n\n### Documentation\n\n- **docs(ci): add native fixtures, quality audit and CI wiring** (#5498)\n\n### Stats\n\n**20 PRs merged** | **5 new features** | **13 bug fixes**\n\n### Install / Update\n\nThe npm CLI and the Claude Code marketplace/plugin are separate install tracks, not either/or replacements. Update whichever track you use; if you have both installed, update both. CLI-dependent skill paths such as `ask` and CLI-backed `team` require the `omc` CLI from the npm package.\n\n**CLI / runtime:**\n\n```bash\nnpm install -g oh-my-claude-sisyphus@5.26.0\n```\n\n**Claude Code plugin:**\n\n```text\n/plugin marketplace update omc\n```\n\n**Full Changelog**: https://github.com/Yeachan-Heo/oh-my-claudecode/compare/v5.25.0...v5.26.0\n\n## Contributors\n\nThank you to all contributors who made this release possible!\n\n@maciejdrazkowski @pangpang778 @Yeachan-Heo\n",
+  "mentions_count": 3
 }
