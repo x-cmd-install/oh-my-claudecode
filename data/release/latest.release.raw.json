@@ -41,5 +41,17 @@
   "tarball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/tarball/v5.29.0",
   "zipball_url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/zipball/v5.29.0",
   "body": "# oh-my-claudecode v5.29.0: time envelope, local Jev ONNX server, manual skills, codegraph and archive readers\n\n## Release Notes\n\nRelease with **5 new features** and **1 bug fix** across **6 merged PRs**.\n\n### New Features\n\n- **feat: add opt-in time envelope and local jev-onnx server** (#5688)\n- **feat(skills): add eight manual-only skills and the beads session hint** (#5773)\n- **feat(cli): add omc skill-curator command and learned-skill scan** (#5802)\n- **feat(tools): add the opt-in codegraph tool** (#5774)\n- **feat(tools): add the opt-in archive_read tool for zip archives** (#5819)\n\n### Bug Fixes\n\n- **fix(jev): mask and bound task, error and learner state; fix subagent claim and lock deadline** (#5718)\n\n### Stats\n\n- **6 PRs merged** | **5 new features** | **1 bug fix** | **0 security/hardening improvements** | **0 other changes**\n\n### Install / Update\n\nThe npm CLI and the Claude Code marketplace/plugin are separate install tracks, not either/or replacements. Update whichever track you use; if you have both installed, update both. CLI-dependent skill paths such as `ask` and CLI-backed `team` require the `omc` CLI from the npm package.\n\n**CLI / runtime:**\n\n```bash\nnpm install -g oh-my-claude-sisyphus@5.29.0\n```\n\n**Claude Code plugin:**\n\n```text\n/plugin marketplace update omc\n```\n\n**Full Changelog**: https://github.com/Yeachan-Heo/oh-my-claudecode/compare/v5.28.0...v5.29.0\n\n## Contributors\n\nThank you to all contributors who made this release possible!\n\n@maciejdrazkowski\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/Yeachan-Heo/oh-my-claudecode/releases/491532358/reactions",
+    "total_count": 1,
+    "+1": 1,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 1
 }
