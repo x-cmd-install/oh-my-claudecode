@@ -1,0 +1,169 @@
+about:
+  description: "Teams-first Multi-agent orchestration for Claude Code"
+  license: NOASSERTION
+  homepage: https://oh-my-claudecode.dev
+  head: 3531abc
+  archived: false
+  latestVersion: "v5.31.1"
+  latestRelease: "v5.31.1"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:27:09Z
+timeline:
+  created: 2026-01-09
+  lastCommit: 2026-12-30
+  lastVersion: 2026-12-30
+  lastRelease: 2026-12-30
+  lastPrerelease: 
+popularity:
+  star: 41499
+  watcher: 113
+  fork: 3695
+  release: 319
+  contributor: 191
+  pullRequest: 4769
+  issue: 1673
+language:
+  JavaScript: 58716465
+  TypeScript: 56651675
+  Python: 1011912
+  Shell: 551429
+  Lean: 61011
+  Mermaid: 30695
+  TLA: 30612
+  C: 11744
+  Java: 2717
+  Go Template: 1912
+totalBytes: 117070172
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 25
+    mergedPR: 1211
+    openPR: 16
+    closedIssue: 28
+    openIssue: 18
+    commit: 5789
+  last60d:
+    since: 2026-11-03
+    release: 34
+    mergedPR: 1491
+    openPR: 16
+    closedIssue: 69
+    openIssue: 21
+    commit: 6440
+  last90d:
+    since: 2026-10-04
+    release: 65
+    mergedPR: 1940
+    openPR: 16
+    closedIssue: 163
+    openIssue: 21
+    commit: 7249
+  last180d:
+    since: 2026-07-06
+    release: 83
+    mergedPR: 2360
+    openPR: 16
+    closedIssue: 372
+    openIssue: 22
+    commit: 8217
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 3888
+    openPR: 16
+    closedIssue: 1651
+    openIssue: 22
+    commit: 12510
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 3888
+    openPR: 16
+    closedIssue: 1651
+    openIssue: 22
+    commit: 28719
+total:
+  release: 319
+  mergedPR: 3888
+  openPR: 16
+  closedIssue: 1651
+  openIssue: 22
+  commit: 28719
+---
+path: /home/runner/.x-repo/github.com/Yeachan-Heo/oh-my-claudecode
+collectedAt: 2027-01-02T07:28:12Z
+loc:
+  TypeScript:
+    code: 1101945
+    comments: 84429
+    blanks: 128524
+    files: 4403
+  JavaScript:
+    code: 256790
+    comments: 32753
+    blanks: 19731
+    files: 925
+  Json:
+    code: 50539
+    comments: 0
+    blanks: 0
+    files: 124
+  Python:
+    code: 16263
+    comments: 711
+    blanks: 2090
+    files: 32
+  Sh:
+    code: 9576
+    comments: 1518
+    blanks: 1425
+    files: 59
+  Lean:
+    code: 1457
+    comments: 14
+    blanks: 131
+    files: 11
+  Yaml:
+    code: 367
+    comments: 34
+    blanks: 18
+    files: 11
+  C:
+    code: 264
+    comments: 8
+    blanks: 21
+    files: 1
+  ForgeConfig:
+    code: 114
+    comments: 0
+    blanks: 0
+    files: 34
+  Java:
+    code: 58
+    comments: 2
+    blanks: 3
+    files: 1
+  Toml:
+    code: 2
+    comments: 3
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 46752
+    blanks: 17689
+    files: 661
+  Text:
+    code: 0
+    comments: 5021
+    blanks: 1448
+    files: 153
+total:
+  code: 1443602
+  comments: 172584
+  blanks: 171854
+  files: 6416
+---
+
+---
